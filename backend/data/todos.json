@@ -3,11 +3,26 @@
     "id": "1",
     "title": "Welcome to Todo App",
     "description": "This is a sample todo. Edit or delete it, or create your own tasks.",
-    "completed": false,
+    "completed": true,
     "priority": "medium",
     "dueDate": null,
-    "tags": ["welcome"],
+    "tags": [
+      "welcome"
+    ],
     "createdAt": "2026-06-28T10:00:00.000Z",
-    "updatedAt": "2026-06-28T10:00:00.000Z"
+    "updatedAt": "2026-06-28T15:01:30.543Z"
+  },
+  {
+    "id": "mqxx2r4ao5qnc",
+    "title": "Test todo",
+    "description": "",
+    "completed": false,
+    "priority": "high",
+    "dueDate": null,
+    "tags": [
+      "test"
+    ],
+    "createdAt": "2026-06-28T15:01:30.442Z",
+    "updatedAt": "2026-06-28T15:01:30.442Z"
   }
 ]
