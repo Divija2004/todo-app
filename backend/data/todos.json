@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1",
+    "title": "Welcome to Todo App",
+    "description": "This is a sample todo. Edit or delete it, or create your own tasks.",
+    "completed": false,
+    "priority": "medium",
+    "dueDate": null,
+    "tags": ["welcome"],
+    "createdAt": "2026-06-28T10:00:00.000Z",
+    "updatedAt": "2026-06-28T10:00:00.000Z"
+  }
+]
